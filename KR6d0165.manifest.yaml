@@ -2,12 +2,15 @@ canonical_identifier: bkk:krp/KR6d0165/v1
 canonical_location: https://kanripo.org/bkk/KR6d0165/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 十不二門指要鈔詳解
   identifiers:
-    alt_id:
-    - X56n0931
+    krp: KR6d0165
+    cbeta: X56n0931
+    cbeta_old_id: X56n0931
+    authorityid: CA0003037
+    json_key: X0931
   source:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X56/X56n0931.xml
@@ -15,165 +18,75 @@ metadata:
   edition:
     short: bkk
 editions:
-- short: 卍續
-  label: 卍續
-  source_xml_id: wit.orig
-- short: X
+- {short: 卍續, label: 卍續, source_xml_id: wit.orig}
 assets:
   parts:
-  - {seq: 0, filename: KR6d0165_000.yaml, hash: 'sha256:eca24879fe4351be5775203e2963a4e05e3fe9a136fcbc916ff9b215a7a3a185'}
-  - {seq: 2, filename: KR6d0165_002.yaml, hash: 'sha256:98aab0e124c0ddc4c8589db4173f8681fa5c0fb046860d0376ac2f01d53af896'}
-  - {seq: 3, filename: KR6d0165_003.yaml, hash: 'sha256:c4b31da4e1f014bd76ce7dced0fa45204fe365e8573d0d1333cba1dc0d04b645'}
-  - {seq: 4, filename: KR6d0165_004.yaml, hash: 'sha256:2007309cf0b49671afbbd933f56d21c92df53f91e7d710ec5ddbc888c7d92b3f'}
-  - {seq: 5, filename: KR6d0165_005.yaml, hash: 'sha256:5c25f643344876da5a81344f14c6a67018a35ed2a5e2d7b0d4172d57f5308ab5'}
+  - {seq: 0, filename: KR6d0165_000.yaml, hash: 'sha256:021119733923b9578cac6d9042568e68c175c67e4aec2018bd0d5d0d8dd67927'}
+  - {seq: 2, filename: KR6d0165_002.yaml, hash: 'sha256:8db4b6652de035bcf2c5873b7c31a0c2d2af9ebc8175fe65b7ad4855e2b89081'}
+  - {seq: 3, filename: KR6d0165_003.yaml, hash: 'sha256:7a61c18a9273903cf6339840751a841193090eb9a93f56db3998785e73279d85'}
+  - {seq: 4, filename: KR6d0165_004.yaml, hash: 'sha256:109005c138517de855cd3ebc2dde1092ca62f0e5f3059bfcc53aa1f94abd526a'}
+  - {seq: 5, filename: KR6d0165_005.yaml, hash: 'sha256:41486649af27a34c4a31520346b6b41c5e15a5acbe6f93d6ad212a8ccb2cfd27'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0165_000.markers.yaml, hash: 'sha256:ca6b33db4bff49ede1c7f75b7c1d132d1b73548b064abcfb2a63dcfe7561ea61'}
-  - {seq: 2, role: markers, filename: assets/KR6d0165_002.markers.yaml, hash: 'sha256:6e82163d516afa9e9bf80164eb1401c506264f5d4ea60dd8746b6efa0ccd8bec'}
-  - {seq: 3, role: markers, filename: assets/KR6d0165_003.markers.yaml, hash: 'sha256:6a789e117584332ee31c4479703e260a2fec2f6e1b6cee1fc28b10f6068228c8'}
-  - {seq: 4, role: markers, filename: assets/KR6d0165_004.markers.yaml, hash: 'sha256:a086abae6a14e7662697bd7690b310cef6e7369dc2d96ff098469831355d08fb'}
-  - {seq: 5, role: markers, filename: assets/KR6d0165_005.markers.yaml, hash: 'sha256:635858b6186f21d904731a5376f72809984196ae10a9768399c09d191ed6d6a3'}
+  - {seq: 0, role: markers, filename: assets/KR6d0165_000.markers.yaml, hash: 'sha256:97d50d2689539452ab41503ff4788851c191d80c06a4693cfcee0923bc6f2978'}
+  - {seq: 2, role: markers, filename: assets/KR6d0165_002.markers.yaml, hash: 'sha256:dbdc7da897af41d841b06fedea20a0cd1b73d156c39787bfd348722c47022896'}
+  - {seq: 3, role: markers, filename: assets/KR6d0165_003.markers.yaml, hash: 'sha256:5926b6ba1c640848df481ca62a963b7fa32e1a3bd57adc7d612821564b4e4537'}
+  - {seq: 4, role: markers, filename: assets/KR6d0165_004.markers.yaml, hash: 'sha256:96eaf0d4eaf8e895ab6c7ffe4f92ca8250c343f8c635d9868e14c020356554de'}
+  - {seq: 5, role: markers, filename: assets/KR6d0165_005.markers.yaml, hash: 'sha256:b00219912efd65ce8cf2b1bee6fb833af2f7427779630852afe128b60b5be6d9'}
 table_of_contents:
-- ref:
-    seq: 0
-    marker_id: KR6d0165_X_000-mulu-1
-    span:
-    - front
-    - 0
-    - 0
+- ref: {seq: 0, marker_id: KR6d0165_X_000-mulu-1, span: [front, 0, 0]}
   label: No. 931-A 重刻十不二門指要鈔詳解引
   type: mulu
   level: 1
-- ref:
-    seq: 0
-    marker_id: KR6d0165_X_000-mulu-2
-    span:
-    - front
-    - 188
-    - 188
+- ref: {seq: 0, marker_id: KR6d0165_X_000-mulu-2, span: [front, 188, 188]}
   label: 重刻十不二門指要鈔詳解凡例(九條)
   type: mulu
   level: 1
-- ref:
-    seq: 0
-    marker_id: KR6d0165_X_000-mulu-3
-    span:
-    - front
-    - 500
-    - 500
+- ref: {seq: 0, marker_id: KR6d0165_X_000-mulu-3, span: [front, 500, 500]}
   label: No. 931-B 合刻十不二門指要鈔詳解序
   type: mulu
   level: 1
-- ref:
-    seq: 0
-    marker_id: KR6d0165_X_000-mulu-4
-    span:
-    - front
-    - 759
-    - 759
+- ref: {seq: 0, marker_id: KR6d0165_X_000-mulu-4, span: [front, 759, 759]}
   label: No. 931-C 十不二門指要鈔詳解總序
   type: mulu
   level: 1
-- ref:
-    seq: 0
-    marker_id: KR6d0165_X_000-mulu-5
-    span:
-    - front
-    - 1478
-    - 1478
+- ref: {seq: 0, marker_id: KR6d0165_X_000-mulu-5, span: [front, 1478, 1478]}
   label: No. 931-D 十不二門指要鈔科
   type: mulu
   level: 1
-- ref:
-    seq: 0
-    marker_id: KR6d0165_X_000-mulu-6
-    span:
-    - front
-    - 2692
-    - 2692
+- ref: {seq: 0, marker_id: KR6d0165_X_000-mulu-6, span: [front, 2692, 2692]}
   label: 十不二門
   type: mulu
   level: 1
-- ref:
-    seq: 0
-    marker_id: KR6d0165_X_000-mulu-7
-    span:
-    - front
-    - 2696
-    - 2696
+- ref: {seq: 0, marker_id: KR6d0165_X_000-mulu-7, span: [front, 2696, 2696]}
   label: 本迹二十重玅
   type: mulu
   level: 1
-- ref:
-    seq: 0
-    marker_id: KR6d0165_X_000-mulu-8
-    span:
-    - front
-    - 2702
-    - 2702
+- ref: {seq: 0, marker_id: KR6d0165_X_000-mulu-8, span: [front, 2702, 2702]}
   label: 十不二門指要鈔序詳解
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6d0165_X_1a-juan-start
-    span:
-    - body
-    - 0
-    - 27968
+- ref: {seq: 2, marker_id: KR6d0165_X_1a-juan-start, span: [body, 0, 27968]}
   label: 十不二門指要鈔詳解卷上本
   type: juan
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6d0165_X_1a-mulu-1
-    span:
-    - body
-    - 31
-    - 31
+- ref: {seq: 2, marker_id: KR6d0165_X_1a-mulu-1, span: [body, 31, 31]}
   label: 十不二門指要鈔詳解
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6d0165_X_1b-juan-start
-    span:
-    - body
-    - 0
-    - 24405
+- ref: {seq: 3, marker_id: KR6d0165_X_1b-juan-start, span: [body, 0, 24405]}
   label: 十不二門指要鈔詳解卷上末
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6d0165_X_2a-juan-start
-    span:
-    - body
-    - 0
-    - 28946
+- ref: {seq: 4, marker_id: KR6d0165_X_2a-juan-start, span: [body, 0, 28946]}
   label: 十不二門指要鈔詳解卷下本
   type: juan
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6d0165_X_2b-juan-start
-    span:
-    - body
-    - 0
-    - 21881
+- ref: {seq: 5, marker_id: KR6d0165_X_2b-juan-start, span: [body, 0, 21881]}
   label: 十不二門指要鈔詳解卷下末
   type: juan
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6d0165_X_2b-mulu-1
-    span:
-    - body
-    - 21627
-    - 21627
+- ref: {seq: 5, marker_id: KR6d0165_X_2b-mulu-1, span: [body, 21627, 21627]}
   label: No. 931-E 合刻十不二門指要鈔詳解䟦
   type: mulu
   level: 1
-hash: sha256:0f200dd8f95ccbdbd1e61fa7632acc4374fdf6da4c5acafd3e07007b089f1f51
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+hash: sha256:91d0417ddd12992e9856aa56807ef0c04b64a0320de10cfad94c391d6fadf4bb

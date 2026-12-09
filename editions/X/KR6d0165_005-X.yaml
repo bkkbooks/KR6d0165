@@ -9,7 +9,7 @@ body:
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 十不二門指要鈔詳解卷下末, id: KR6d0165_X_2b-juan-start, juan_n: 2b, jhead: 十不二門指要鈔詳解卷下末}
   - {type: 'cbeta:juan-end', offset: 21627, content: 十不二門指要鈔詳解卷下末終, id: KR6d0165_X_2b-juan-end, juan_n: 2b, jhead: 十不二門指要鈔詳解卷下末終}
-  - {type: 序, offset: 21627, content: No. 931-E 合刻十不二門指要鈔詳解䟦, id: KR6d0165_X_2b-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 21627, content: No. 931-E 合刻十不二門指要鈔詳解䟦, id: KR6d0165_X_2b-mulu-1, level: '1', mulu_type: 序}
 metadata:
   title: 十不二門指要鈔詳解
   edition:
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X56/X56n0931.xml
     old_id: X56n0931
-hash: sha256:f1ce507f3e7c76f99d0414d2fc4caf37abe0cdf20fe4bf2b557e9d997e944c62
+hash: sha256:41486649af27a34c4a31520346b6b41c5e15a5acbe6f93d6ad212a8ccb2cfd27

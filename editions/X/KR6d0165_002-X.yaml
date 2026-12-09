@@ -8,7 +8,7 @@ body:
   hash: sha256:9f53177ef91c93515d0a7094e3c00d9e345f18162d16adfa21d764bd430e68f1
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 十不二門指要鈔詳解卷上本, id: KR6d0165_X_1a-juan-start, juan_n: 1a, jhead: 十不二門指要鈔詳解卷上本}
-  - {type: 其他, offset: 31, content: 十不二門指要鈔詳解, id: KR6d0165_X_1a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 31, content: 十不二門指要鈔詳解, id: KR6d0165_X_1a-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 27968, content: 十不二門指要鈔詳解卷上本, id: KR6d0165_X_1a-juan-end, juan_n: 1a, jhead: 十不二門指要鈔詳解卷上本}
 metadata:
   title: 十不二門指要鈔詳解
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X56/X56n0931.xml
     old_id: X56n0931
-hash: sha256:9978e840e446aa78f3c57302d3c9f29251ad5f7856a1a03b19c476c73dfb736b
+hash: sha256:8db4b6652de035bcf2c5873b7c31a0c2d2af9ebc8175fe65b7ad4855e2b89081
